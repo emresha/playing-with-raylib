@@ -136,8 +136,7 @@ int main(void)
                 for (int i = 0; i < recLen; i++)
                 {
                     getRecLineIntersection(rectangles[i], line, &res);
-                    Vector2 mousePos = mousePosition;
-                    float curDist = pointsDistance(res, mousePos);
+                    float curDist = pointsDistance(res, mousePosition);
                     if (closest == -1 || closest > curDist)
                     {
                         closest = curDist;
